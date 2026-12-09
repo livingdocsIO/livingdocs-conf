@@ -6,7 +6,7 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/livingdocsIO/livingdocs-conf"
+    "url": "git+https://github.com/livingdocsIO/livingdocs-conf.git"
   },
   "keywords": [
     "livingdocs",
@@ -29,8 +29,5 @@
   "engines": {
     "node": ">=8",
     "npm": ">=6.0.0"
-  },
-  "release": {
-    "extends": "@livingdocs/semantic-release-presets/npm-github"
   }
 }
